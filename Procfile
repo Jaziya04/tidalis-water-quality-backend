@@ -1,0 +1,1 @@
+﻿web: gunicorn tidalis.wsgi
